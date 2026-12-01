@@ -13,7 +13,7 @@
 
 
 ## 最新翻訳版  
-現在の最新版は **SCJP翻訳版 13165946-1** と表示されます。  
+現在の最新版は **SCJP翻訳版 13320575-0** と表示されます。  
 
 ## 注意事項
 
@@ -25,6 +25,9 @@
 
 * v4.10.3 LIVE 版
 [v4.10.3 LIVE](https://github.com/stdblue/StarCitizenJapaneseResources/releases/tag/v4.10-ja_JP-alpha-4.10-LIVE "4.10.3 LIVE 版")  
+
+* v5.0.0 PTU 版
+[v5.0.0 PTU](https://github.com/stdblue/StarCitizenJapaneseResources/releases/tag/v5.x-ja_JP-alpha-5.x-PTU "5.0.0 PTU 版")  
 
 
 ## 現在の翻訳/進捗
