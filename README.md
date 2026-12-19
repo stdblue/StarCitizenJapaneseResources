@@ -1,6 +1,6 @@
 # Star Citizen Japanese Resource Maintenance
 
-## Star Citizen v4.x 用非公式日本語リソース
+## Star Citizen v5.x 用非公式日本語リソース
 
 　Star Citizen VERSION 3.20.0b より多言語リソース対応が CIG 公式からアナウンスされました。  
 　本リソースは Star Citizen 日本コミュニティ有志による手動翻訳をマージしたものとなります。  
@@ -13,7 +13,7 @@
 
 
 ## 最新翻訳版  
-現在の最新版は **SCJP翻訳版 13320575-0** と表示されます。  
+現在の最新版は **SCJP翻訳版 13468618-0** と表示されます。  
 
 ## 注意事項
 
@@ -23,11 +23,8 @@
 
 ## 公開リソース
 
-* v4.10.3 LIVE 版
-[v4.10.3 LIVE](https://github.com/stdblue/StarCitizenJapaneseResources/releases/tag/v4.10-ja_JP-alpha-4.10-LIVE "4.10.3 LIVE 版")  
-
-* v5.0.0 PTU 版
-[v5.0.0 PTU](https://github.com/stdblue/StarCitizenJapaneseResources/releases/tag/v5.x-ja_JP-alpha-5.x-PTU "5.0.0 PTU 版")  
+* v5.0.0 LIVE 版
+[v5.0.0 LIVE](https://github.com/stdblue/StarCitizenJapaneseResources/releases/tag/v5.0-ja_JP-alpha-5.0-LIVE "5.0.0 LIVE 版")  
 
 
 ## 現在の翻訳/進捗
